@@ -1,0 +1,15 @@
+0 Keys
+1 glasses
+2 scissors
+3 lip balm/lipstick
+4 hair clips
+5 headphones
+6 remote
+7 Notebook/book
+8 Phone
+9 keyboard
+10 purse
+11 medicines bottles/bottles
+12 pen/highlighter
+13 empty surface
+14 mouse
