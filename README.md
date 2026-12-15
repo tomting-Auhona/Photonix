@@ -316,12 +316,9 @@ Photonix/
 ├── photonix_pan_tilt.py
 ├── thai_commands.py
 ├── typhoon_decode.py
-├── requirements.txt
-├── requirements-thai.txt
 ├── models/
 ├── hardware/
 ├── tests/
-├── assets/
 ├── .gitignore
 └── README.md
 ```
