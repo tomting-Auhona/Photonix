@@ -110,27 +110,6 @@ or smaller targets.
 
 ---
 
-## System Architecture
-
-```mermaid
-flowchart TD
-    A[Webcam] --> B[OpenCV Workspace Processing]
-    B --> C[YOLOE Object Detection]
-    B --> D[Selective SAHI Deep Search]
-    C --> E[Teachable Machine Classifier]
-    D --> E
-    E --> F[Object Tracking]
-    F --> G[Spatial Memory]
-    H[English and Thai Voice Input] --> I[Command Interpretation]
-    I --> J[Target Retrieval]
-    G --> J
-    J --> K[Calibrated Coordinate Mapping]
-    K --> L[Serial Communication]
-    L --> M[Arduino UNO R4 Minima]
-    M --> N[Pan-Tilt Mechanism]
-    M --> O[NeoPixel and Traffic Light]
-```
-
 ---
 
 ## Supported Objects
