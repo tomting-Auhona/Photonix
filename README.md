@@ -517,4 +517,10 @@ over something as simple as losing an object.
 
 **Light is the Screen. Independence is the Vision.**
 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-13 at 12 12 16" src="https://github.com/user-attachments/assets/045e6027-440c-46f7-ad74-300ec9871f3e" />
+<img width="1600" height="876" alt="WhatsApp Image 2026-12-13 at 12 12 21" src="https://github.com/user-attachments/assets/b3d87f31-0df4-4960-b4b4-a4633be24b52" />
+<img width="703" height="382" alt="Photonix" src="https://github.com/user-attachments/assets/c633cc2b-39f8-4891-8b8d-8a53f1856236" />
+<img width="703" height="373" alt="Photonix (1)" src="https://github.com/user-attachments/assets/647309b0-f534-45b1-b0da-fa8a911604c5" />
+
+
 </div>
